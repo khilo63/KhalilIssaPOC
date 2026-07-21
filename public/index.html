@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Food Menu POC</title>
+  <style>
+    /* Minimal styling, per assignment instructions */
+    body { font-family: Arial, sans-serif; margin: 2rem; }
+    table { border-collapse: collapse; width: 100%; max-width: 500px; }
+    th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
+    th { background-color: #f2f2f2; }
+    .disclaimer {
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      color: #666;
+      border-top: 1px solid #ddd;
+      padding-top: 0.75rem;
+    }
+  </style>
+</head>
+<body>
+  <h1>Food Menu</h1>
+  <table id="foodTable">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Rows are inserted dynamically by script.js -->
+    </tbody>
+  </table>
+
+  <p class="disclaimer">
+    Disclaimer: This application is student work created solely to
+    demonstrate web development skills and is not intended for real
+    commercial use.
+  </p>
+
+  <script src="script.js"></script>
+</body>
+</html>
